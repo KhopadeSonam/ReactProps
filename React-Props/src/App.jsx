@@ -7,6 +7,7 @@ export default function App() {
   return (
     <div>
       <h1>Welcome to Props</h1>
+      <h2>Thank You!</h2>
       <Greeting name = "Aishwarya" age1 = {age} item = {skill}/>
     </div>
   )
