@@ -8,6 +8,7 @@ export default function App() {
     <div>
       <h1>Welcome to Props</h1>
       <h2>Thank You!</h2>
+      <h3>This is a React project</h3>
       <Greeting name = "Aishwarya" age1 = {age} item = {skill}/>
     </div>
   )
